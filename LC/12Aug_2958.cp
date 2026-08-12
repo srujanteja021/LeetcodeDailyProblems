@@ -1,6 +1,6 @@
         // Sliding Window
         // Shrinking Window when frequency exceeds k
-
+       // 2958 : length of longest subarray with at most k freq
 class Solution {
 public:
     int maxSubarrayLength(vector<int>& nums, int k) {
